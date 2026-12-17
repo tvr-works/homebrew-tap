@@ -11,7 +11,10 @@ cask "key@alpha" do
     skip "Homebrew updates are published manually"
   end
 
-  conflicts_with cask: ["key@beta", "key@rc"]
+  conflicts_with cask: [
+    "key@beta",
+    "key@rc",
+  ]
   depends_on macos: :tahoe
 
   app "Key Preview.app"
