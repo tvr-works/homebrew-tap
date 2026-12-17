@@ -1,6 +1,6 @@
 cask "key" do
-  version "v0.4.1"
-  sha256 "0904ff9bd8ff57f00305cff22176d8677d340e0bfede27b46b72b64cda87476a"
+  version "v0.5.0"
+  sha256 "c3898e6ad52fa0866b579dbff22c0f6698a7b4f57b237e32a9c4fea3237e53cb"
 
   url "https://github.com/tvr-works/key/releases/download/#{version}/Key-#{version}.zip"
   name "Key"
